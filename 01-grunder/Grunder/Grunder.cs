@@ -25,8 +25,14 @@ public static class Ovningar
     /// </summary>
     public static int StorstAvTva(int a, int b)
     {
-        // Skriv din kod här
-        throw new NotImplementedException();
+        if (b > a)
+        {
+            return b;
+        }
+        else
+        {
+            return a;
+        }
     }
 
     /// <summary>
@@ -40,8 +46,14 @@ public static class Ovningar
     /// </summary>
     public static bool ArJamnt(int tal)
     {
-        // Skriv din kod här
-        throw new NotImplementedException();
+        if (tal % 2 == 0)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 
     /// <summary>
@@ -61,8 +73,34 @@ public static class Ovningar
     /// </summary>
     public static string Betyg(int poang)
     {
-        // Skriv din kod här
-        throw new NotImplementedException();
+        if (poang <= 100 && poang >= 90)
+        {
+            return "A";
+        }
+        else if (poang <= 89 && poang >= 80)
+        {
+            return "B";
+        }
+        else if (poang <= 79 && poang >= 70)
+        {
+            return "C";
+        }
+        else if (poang <= 69 && poang >= 60)
+        {
+            return "D";
+        }
+        else if (poang <= 59 && poang >= 50)
+        {
+            return "E";
+        }
+        else if (poang <= 49 && poang >= 0)
+        {
+            return "F";
+        }
+        else
+        {
+            return "FEL!!!";
+        }
     }
 
     // =====================================================================
