@@ -136,7 +136,14 @@ public static class Ovningar
     /// </summary>
     public static int AntalJamnaUppTill(int n)
     {
-        
+        if (n > 1)
+        {
+            return n / 2;
+        }
+        else
+        {
+            return 0;
+        }
     }
 
     /// <summary>
