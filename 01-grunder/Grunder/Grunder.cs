@@ -116,8 +116,14 @@ public static class Ovningar
     /// </summary>
     public static int SummaUppTill(int n)
     {
-        // Skriv din kod här
-        throw new NotImplementedException();
+        int summa = 0;
+
+        for (int tal = 1; tal <= n; tal++)
+        {
+            summa += tal;
+        }
+        return summa;
+
     }
 
     /// <summary>
@@ -130,8 +136,7 @@ public static class Ovningar
     /// </summary>
     public static int AntalJamnaUppTill(int n)
     {
-        // Skriv din kod här
-        throw new NotImplementedException();
+        
     }
 
     /// <summary>
